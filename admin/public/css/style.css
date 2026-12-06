@@ -1,0 +1,111 @@
+/* CSS Document */
+.just-padding {
+    padding: 15px;
+}
+
+.list-group.list-group-root {
+    padding: 0;
+    overflow: hidden;
+}
+
+.list-group.list-group-root .list-group {
+    margin-bottom: 0;
+}
+
+.list-group.list-group-root .list-group-item {
+    border-radius: 0;
+    border-width: 1px 0 0 0;
+}
+
+.list-group.list-group-root > .list-group-item:first-child {
+    border-top-width: 0;
+}
+
+.list-group.list-group-root > .list-group > .list-group-item {
+    padding-left: 30px;
+}
+
+.list-group.list-group-root > .list-group > .list-group > .list-group-item {
+    padding-left: 45px;
+}
+
+.list-group-item .glyphicon {
+    margin-right: 5px;
+}
+
+.text-center {
+	text-align:center;
+}
+
+#accordion1 {
+	width:90%;
+	margin-left:auto;
+	margin-right:auto;
+	background-color:white;
+}
+
+#tablem2 {
+	width:80%;
+	margin-left:auto;
+	margin-right:auto;
+}
+
+#tablem2 > thead > tr > th {
+	text-align:center;
+}
+
+.m-b-lg {
+	margin-bottom:30px;
+}
+
+.m-t-lg {
+	margin-top:40px;
+	margin-bottom:0px;
+}
+
+.m-b-lg {
+	margin-bottom:40px;
+}
+
+.p-t-sm {
+	padding-top:10px;
+}
+
+.p-b-sm {
+	padding-bottom:10px;
+}
+
+
+
+
+.datepicker-switch, .today,.clear {
+	text-align:center;
+}
+
+.edit-m2, .remove-m2, .remove-m1, .removeItem {
+	padding-right : 10px;
+	padding-left:10px;
+	cursor:pointer;
+}
+
+.footermenu {
+	/* position: absolute;
+    //bottom: 0;*/
+	 bottom: 0;
+	margin-bottom: 10px;
+	width: 200px;
+	margin: 50px auto 10px;	
+	width: 100%;
+	display: block;
+	text-align:center;
+}
+
+#tablemaster > thead > tr > th {
+	text-align : center;
+}
+
+.text-right {
+	text-align: right;
+}
+
+

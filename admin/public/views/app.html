@@ -1,0 +1,19 @@
+<!-- navbar -->
+<!-- / navbar -->
+<!-- menu
+<div data-ng-include=" 'templates/blocks/aside.html' " class="app-aside hidden-xs bg-black bg-black-n">
+</div>
+/ menu -->
+
+<!-- content -->
+<div class="app-content">
+    <div ui-butterbar></div>
+    <!--<a href class="off-screen-toggle hide" ui-toggle-class="off-screen" data-target=".app-aside"></a>-->
+
+    <div class="sub-page-wrapper" ui-view></div>
+<!-- /.page-wrapper -->
+</div>
+<!-- /content -->
+
+<!-- footer -->
+<div data-ng-include=" 'views/blocks/footer.php'" class="sub-page-wrapper" ></div>

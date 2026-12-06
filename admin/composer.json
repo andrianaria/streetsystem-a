@@ -1,0 +1,27 @@
+{
+  "name": "rollrock/rollrock",
+  "require": {
+    "php": ">=5.4.0",
+    "slim/slim": "^4.0",
+    "slim/extras": "2.*",
+    "illuminate/console": "*",
+    "illuminate/database": "*",
+    "illuminate/events": "*",
+    "illuminate/filesystem": "*",
+    "davedevelopment/phpmig": "1.1.*@dev",
+    "pimple/pimple": "1.*",
+    "aws/aws-sdk-php-resources": "0.3.*",
+    "phpmailer/phpmailer": "~6.0",
+    "khill/fontawesomephp": "~2.0",
+    "aws/aws-sdk-php": "^3.337",
+    "vlucas/phpdotenv": "^5.6"
+  },
+  "autoload": {},
+  "config": {
+    "bin-dir": "bin/",
+    "allow-plugins": {
+      "kylekatarnls/update-helper": true
+    }
+  },
+  "license": "MIT"
+}
