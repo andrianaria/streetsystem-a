@@ -9,7 +9,7 @@ if (isset($_COOKIE['username'])) $_SESSION['submit']['username'] = $_COOKIE['use
     <div class="login-shell">
         <section class="login-intro" aria-label="Roll&Rock System">
             <div class="login-brand">
-                <img src="assets/rollrock-wordmark.svg" alt="RollRock" class="login-logo">
+                <img src="assets/rollrock-logo.png" alt="Roll&amp;Rock" class="login-logo">
                 <span>Sistem Roll&amp;Rock</span>
             </div>
             <div class="login-intro-copy">

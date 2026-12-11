@@ -1,6 +1,6 @@
 <div class="bs-example">
     <ul class="nav nav-pills">
-        <li> <a ui-sref="app.home"><img src="assets/rollrock-wordmark.svg" style="width:42px;height:42px;object-fit:contain;vertical-align:middle;margin-right:8px" alt="RollRock">Roll&Rock System</a></li>
+        <li> <a ui-sref="app.home"><img src="assets/rollrock-logo.png" style="width:160px;height:30px;object-fit:cover;object-position:center;vertical-align:middle;margin-right:8px" alt="Roll&amp;Rock System"></a></li>
         <li class="dropdown pull-right">
             <?php
 	if( isset( $_SESSION['login'] ) ) {

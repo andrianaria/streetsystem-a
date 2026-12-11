@@ -8,7 +8,7 @@ The retained business modules include daily income/expense entry, stock and reci
 
 ## Contents and omissions
 
-Application PHP, JavaScript, views, styles, existing tests, dependency manifests and incremental SQL changes are retained. Display branding is Roll&Rock. Delivery and bank/contact configuration no longer contains a real company's account details or operational contacts. The small SVG wordmark is original source artwork.
+Application PHP, JavaScript, views, styles, existing tests, dependency manifests and incremental SQL changes are retained. Display branding is Roll&Rock, with the included PNG wordmark used on sign-in, navigation and invoice headers. A local SVG remains for the browser icon. Invoice images use PHP GD when available; text headers remain when it is absent. Delivery and bank/contact configuration no longer contains a real company's account details or operational contacts. The small SVG wordmark is original source artwork.
 
 The package excludes dependency directories, Git history, deployment/server configurations, private keys, environment files, logs, database dumps, uploads, generated spreadsheets, manuals and operational PDFs, caches, build output, old raster branding, unused third-party executable bins and the unused GPL browser detector. Refer to `THIRD_PARTY_NOTICES.md` for retained Apache-licensed CSS and dependency licensing boundaries.
 

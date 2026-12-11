@@ -42,11 +42,11 @@ if (!$res || $res->num_rows === 0) {
 $row = $res->fetch_assoc();
 
 // Prepare logo as JPEG binary (convert from PNG using GD, flatten on white background to avoid black transparency)
-$logoPath = null;
+$logoPath = __DIR__ . '/../assets/rollrock-logo.png';
 $logoJpeg = null;
 $logoW = 0;
 $logoH = 0;
-if ($logoPath && file_exists($logoPath)) {
+if (file_exists($logoPath) && function_exists('imagecreatefrompng')) {
     $img = @imagecreatefrompng($logoPath);
     if ($img) {
         $logoW = imagesx($img);
